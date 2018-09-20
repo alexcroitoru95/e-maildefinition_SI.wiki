@@ -1,4 +1,4 @@
-**Criptare mesaj folosind ASP.NET MVC4 (Rijndael + RSA)**
+# **Criptare mesaj folosind ASP.NET MVC4 (Rijndael + RSA)**
 
 **I. INTRODUCERE**
 
@@ -107,5 +107,5 @@ publice si a celei private, deoarece scopul este acela de a
 putea previzualiza cum se desfasoara acest proces de
 criptare/decriptare.
 
-**Croitoru Alexandru-Razvan**
+**Croitoru Alexandru-Răzvan**
 **Anul III, Ingineria Sistemelor, Grupa 1.2**
