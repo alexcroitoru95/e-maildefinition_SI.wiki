@@ -110,9 +110,12 @@ criptare/decriptare.
 **IV.Bibliografie**
 
 [1] [https://en.wikipedia.org/wiki/ASP.NET_MVC](https://en.wikipedia.org/wiki/ASP.NET_MVC)
+
 [2] [https://msdn.microsoft.com/en-us/library/bb397867(v=vs.110).aspx](https://msdn.microsoft.com/en-us/library/bb397867(v=vs.110).aspx)
+
 [3] [http://security.ittoolbox.com/documents/aes-vs-rsa-13016](http://security.ittoolbox.com/documents/aes-vs-rsa-13016)
-[4] [http://security.ittoolbox.com/documents/aes-vs-rsa-13016](http://security.ittoolbox.com/documents/aes-vs-rsa-13016)
+
+[4] [http://www.securitatea-informatiilor.ro/solutii-de-securitate-it/algoritmul-de-criptografie-rsa/](http://www.securitatea-informatiilor.ro/solutii-de-securitate-it/algoritmul-de-criptografie-rsa/)
 
 **Croitoru Alexandru-Răzvan**
 **Anul III, Ingineria Sistemelor, Grupa 1.2**
