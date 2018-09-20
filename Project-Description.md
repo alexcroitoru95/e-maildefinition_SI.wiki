@@ -59,6 +59,7 @@ pachetul de criptare.
 
 _B. Exportarea si importarea cheii publice si a celei_
 _private._
+
 Exportarea cheii publice este folosita pentru a
 permite si altor utilizatori sa poata cripta in continuare
 mesaje catre destinatarul care are cheia privata. Acesta
