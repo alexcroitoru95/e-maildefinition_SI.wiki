@@ -1,4 +1,4 @@
-# **Criptare mesaj folosind ASP.NET MVC4 (Rijndael + RSA)**
+## **Criptare mesaj folosind ASP.NET MVC4 (Rijndael + RSA)**
 
 **I. INTRODUCERE**
 
