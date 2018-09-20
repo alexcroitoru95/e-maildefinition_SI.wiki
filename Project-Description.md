@@ -107,7 +107,7 @@ publice si a celei private, deoarece scopul este acela de a
 putea previzualiza cum se desfasoara acest proces de
 criptare/decriptare.
 
-**IV.Bibliografie**
+**IV. BIBLIOGRAFIE**
 
 [1] [https://en.wikipedia.org/wiki/ASP.NET_MVC](https://en.wikipedia.org/wiki/ASP.NET_MVC)
 
